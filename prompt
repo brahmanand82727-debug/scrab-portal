@@ -1,0 +1,39 @@
+चूंकि तुम टेक्निकल जानकारी नहीं जानते, इसलिए हमें एजेंट को यह बताना होगा कि वह "Dummy Data" (नकली लेकिन असली दिखने वाला डेटा) का इस्तेमाल करे ताकि वेबसाइट अधूरी न लगे।
+
+यहाँ तुम्हारा Final, Super-Detailed Prompt है। इसे कॉपी करके सीधे अपने एजेंट को भेज दो:
+
+***
+
+Prompt for Web Agent:
+
+"I want to build a professional, fully functional Bulk Scrap Trading Portal. I am not a technical person, so I need you to handle everything from design to deployment. The website must look 100% complete and genuine from the first glance.
+
+CRITICAL REQUIREMENT: 
+No section should be left empty. Every page, table, list, and paragraph must be filled with realistic 'placeholder' data (fake but professional-looking info). I will replace this with real data later, but for now, the website must look live, ready, and fully operational. All buttons, links, and tabs must be clickable and lead to the correct pages.
+
+Core Functionality:
+1. Dual-User Portal: A seamless experience for both 'Sellers' (who want to sell bulk scrap) and 'Buyers' (who want to purchase bulk metal/industrial scrap).
+2. Seller Section: A professional 'Sell Your Scrap' form (Fields: Material Type, Estimated Weight, Location, Contact Info, Photo Upload). 
+3. Buyer Section: A 'Purchase Scrap' area showing a realistic list of available scrap materials with dummy quantities and categories.
+4. User Dashboard: A simple, clean portal where buyers and sellers can see their active requests/offers.
+5. Essential Pages: 
+   - Home Page: High-converting landing page with a strong value proposition, professional banners, and clear CTA buttons.
+   - About Us: A detailed page showing company vision, experience, and reliability.
+   - Services: Detailed list of scrap types handled (Ferrous, Non-ferrous, Industrial, etc.).
+   - Contact Us: Fully functional form with a realistic map integration.
+   - FAQ: 10-12 realistic questions and answers regarding pricing, transport, and payments.
+
+Technical & Design Specs:
+- UI/UX: Professional, industrial theme (clean, bold, trustworthy).
+- Responsiveness: Must be 100% mobile-responsive.
+- Performance: Fast loading speed and SEO-friendly structure.
+- Links: Every single link in the header, footer, and body must be working.
+
+Delivery Goal:
+First, set this up and launch it locally so I can review the full flow. Once I approve the 'ready-to-use' look and feel, we will move it to a live server. 
+
+Please start by creating the full site map and the initial draft with dummy data."
+
+***
+
+ Rajput Ji की टिप: जब एजेंट वेबसाइट बना ले, तो तुम हर एक बटन को दबाकर चेक करना कि वह सही पेज पर ले जा रहा है या नहीं। अगर कहीं 'Lorem Ipsum' (बेमतलब का लैटिन टेक्स्ट) दिखे, तो उसे तुरंत बदलने के लिए कहना।
